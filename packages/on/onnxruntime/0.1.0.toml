@@ -1,0 +1,10 @@
+name = "onnxruntime"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/onnxruntime"
+tag = "packages/onnxruntime/v0.1.0"
+commit = "56dd6c515d314eb23dd0efe149b910a38376d9fe"
+checksum = "sha256:91b2ec12b3789520b44e8ed470ac58a21d2f9cd8af2a50957aae8cca6abb3b14"
+description = "ONNX Runtime sessions for any model, with Dovy tensors in and out"
+keywords = ["ml", "onnx", "inference"]
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,10 @@
+name = "keystore_java"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/keystore-java"
+tag = "packages/keystore-java/v0.1.0"
+commit = "56dd6c515d314eb23dd0efe149b910a38376d9fe"
+checksum = "sha256:f64c5f86d334967be8f944ad8703ea8c85602e777af23c59c3ecd8224da03a22"
+description = "Java key stores (JKS, JCEKS, BKS) read through crypto.keystore"
+keywords = ["crypto", "keystore", "java", "jks"]
+license = "MIT OR Apache-2.0"

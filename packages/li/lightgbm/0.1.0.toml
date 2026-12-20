@@ -1,0 +1,10 @@
+name = "lightgbm"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/lightgbm"
+tag = "packages/lightgbm/v0.1.0"
+commit = "56dd6c515d314eb23dd0efe149b910a38376d9fe"
+checksum = "sha256:5f54543d536f2a8893ea2289627cd338bab00e867c001b29f31fea77f547f5de"
+description = "Typed LightGBM bindings: training, early stopping, predictions and importances"
+keywords = ["ml", "lightgbm", "gradient-boosting"]
+license = "MIT OR Apache-2.0"

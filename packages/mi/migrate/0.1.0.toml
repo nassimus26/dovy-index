@@ -1,0 +1,10 @@
+name = "migrate"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "db-drivers/migrate"
+tag = "db-drivers/migrate/v0.1.0"
+commit = "56dd6c515d314eb23dd0efe149b910a38376d9fe"
+checksum = "sha256:1165028fac8f9d6c378517f8bad27a9bf31863cf326dd75e7e8a356f32f9daf2"
+description = "Database schema versioning: versioned migrations, history, locks, rollback and schema diffs"
+keywords = ["database", "migrations", "schema", "flyway"]
+license = "MIT OR Apache-2.0"

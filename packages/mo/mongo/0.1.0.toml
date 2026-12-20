@@ -1,0 +1,10 @@
+name = "mongo"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "db-drivers/mongo"
+tag = "db-drivers/mongo/v0.1.0"
+commit = "56dd6c515d314eb23dd0efe149b910a38376d9fe"
+checksum = "sha256:a6ae341855067f04e3b22803767f7cafc6d7de6f606c9c5980182ffd7df499bd"
+description = "MongoDB driver: documents, queries and transactions"
+keywords = ["database", "mongodb", "documents", "driver"]
+license = "MIT OR Apache-2.0"
