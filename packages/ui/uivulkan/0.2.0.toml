@@ -1,0 +1,10 @@
+name = "uivulkan"
+version = "0.2.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/vulkan"
+tag = "ui/vulkan/v0.2.0"
+commit = "aae6606c0ebbfb17c0c9b2834df474cdbcbbd656"
+checksum = "sha256:e734737ee9b617b114e722098094165396bb41b63c16e84e40c896d48c9e4c52"
+description = "Dovy-UI's Vulkan renderer, for Linux"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,10 @@
+name = "uishellwindows"
+version = "0.2.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/shell-windows"
+tag = "ui/shell-windows/v0.2.0"
+commit = "aae6606c0ebbfb17c0c9b2834df474cdbcbbd656"
+checksum = "sha256:3de1cdd6b3d21650e9d373be8d97d373c400ed0349a3f1b94239b53ac4abed17"
+description = "Dovy-UI's window for Windows"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,10 @@
+name = "jobs"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/jobs"
+tag = "packages/jobs/v0.1.0"
+commit = "aae6606c0ebbfb17c0c9b2834df474cdbcbbd656"
+checksum = "sha256:dde97b6f3363bb709aae2b1e08fd665708903b08f37bbad0e515b4b0c3ecfe93"
+description = "Background jobs: queues with leases, fences, retries, delays and schedules"
+keywords = ["jobs", "queue", "background", "workers"]
+license = "MIT OR Apache-2.0"
