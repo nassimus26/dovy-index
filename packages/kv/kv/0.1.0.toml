@@ -1,0 +1,10 @@
+name = "kv"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/kv"
+tag = "packages/kv/v0.1.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:7e3db336ca95fc2bd92ac244c86d001a03612be4b86152c1d7258b5ae2ae15e5"
+description = "Typed keys and values in PostgreSQL, MySQL, SQLite or Dovy-DB: expiry, compare and set, scans by prefix, in the database's own transactions"
+keywords = ["key-value", "cache", "sessions", "postgres", "database"]
+license = "MIT OR Apache-2.0"

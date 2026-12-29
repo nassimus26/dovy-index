@@ -1,0 +1,10 @@
+name = "mcp"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/mcp"
+tag = "packages/mcp/v0.1.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:8bf716367493920db4d5be2983abae65430436eb3aa31172782d2e6b60b6007c"
+description = "The methods of a service as tools for AI agents, over the Model Context Protocol"
+keywords = ["mcp", "agents", "ai", "tools", "service"]
+license = "MIT OR Apache-2.0"

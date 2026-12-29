@@ -1,0 +1,10 @@
+name = "postgres"
+version = "0.2.0"
+repository = "github.com/nassimus26/dovy"
+dir = "db-drivers/postgres"
+tag = "db-drivers/postgres/v0.2.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:bc69bde95034e54a3e3f28c33f351b499d7fd1297218bcea395ce0c28ba43769"
+description = "PostgreSQL driver for std/sql, also used for Dovy-DB"
+keywords = ["database", "postgres", "sql", "driver"]
+license = "MIT OR Apache-2.0"

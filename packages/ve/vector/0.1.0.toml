@@ -1,0 +1,10 @@
+name = "vector"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/vector"
+tag = "packages/vector/v0.1.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:156ce7618e593900e0dc3d7dd8c0370ae1893d1c0ad27f42852339557e3b0f9c"
+description = "Embeddings kept in PostgreSQL or another SQL database, with exact nearest-neighbour search and no extension to install"
+keywords = ["vectors", "embeddings", "search", "postgres", "database"]
+license = "MIT OR Apache-2.0"

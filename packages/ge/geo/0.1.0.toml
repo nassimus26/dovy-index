@@ -1,0 +1,10 @@
+name = "geo"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/geo"
+tag = "packages/geo/v0.1.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:c840229055592a538922e95d3354fbf003c7074412cca3c3ee339df10e7ab6f6"
+description = "Places on the Earth kept in PostgreSQL or another SQL database: within a distance, a box or a polygon, and the nearest, with no extension to install"
+keywords = ["geography", "places", "postgres", "search", "database"]
+license = "MIT OR Apache-2.0"

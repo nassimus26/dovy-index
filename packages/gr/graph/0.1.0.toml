@@ -1,0 +1,10 @@
+name = "graph"
+version = "0.1.0"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/graph"
+tag = "packages/graph/v0.1.0"
+commit = "b5539790a7a257c30f9b029d91fdbef3138a6812"
+checksum = "sha256:a7763f032022398f63070aa27e42278dbd23a2fa927bf9ec829f48673bca1140"
+description = "Nodes and edges kept in PostgreSQL or another SQL database: neighbours, what can be reached, and the shortest path"
+keywords = ["graph", "network", "postgres", "database"]
+license = "MIT OR Apache-2.0"
