@@ -1,0 +1,10 @@
+name = "uishelllinux"
+version = "0.3.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/shell-linux"
+tag = "ui/shell-linux/v0.3.0"
+commit = "93a3535651e4c25e87b6bb91330e4a6f4bb906d2"
+checksum = "sha256:1dc9f07a64aa92491ff438775491a987e9888dd9af14a5b30e986459aa5cc9dd"
+description = "Dovy-UI's window for Linux"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"

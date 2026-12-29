@@ -1,0 +1,10 @@
+name = "uimetal"
+version = "0.3.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/metal"
+tag = "ui/metal/v0.3.0"
+commit = "93a3535651e4c25e87b6bb91330e4a6f4bb906d2"
+checksum = "sha256:c0e9741ae84f42561ad5cb235adfacd174a566364cf13b8ffe2092198b946cb1"
+description = "Dovy-UI's Metal renderer, for macOS"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"

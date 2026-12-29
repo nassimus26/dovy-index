@@ -1,0 +1,10 @@
+name = "ui"
+version = "0.3.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/core"
+tag = "ui/core/v0.3.0"
+commit = "93a3535651e4c25e87b6bb91330e4a6f4bb906d2"
+checksum = "sha256:6f74df6d9651464abb910a744f413b1527bd01940ea1931747535ee46111ba6f"
+description = "Dovy-UI: components, reactive state, layout, rendering and themes for desktop applications"
+keywords = ["ui", "gui", "desktop", "reactive"]
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,10 @@
+name = "uid3d12"
+version = "0.3.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/d3d12"
+tag = "ui/d3d12/v0.3.0"
+commit = "93a3535651e4c25e87b6bb91330e4a6f4bb906d2"
+checksum = "sha256:2a6cd5ef01a13bb060baa540f27fcca1b8a7f4e7a41f6addd5ca3363bdc36571"
+description = "Dovy-UI's Direct3D 12 renderer, for Windows"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"

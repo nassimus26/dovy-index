@@ -1,0 +1,10 @@
+name = "uishellmac"
+version = "0.3.0"
+repository = "github.com/nassimus26/dovy"
+dir = "ui/shell-macos"
+tag = "ui/shell-macos/v0.3.0"
+commit = "93a3535651e4c25e87b6bb91330e4a6f4bb906d2"
+checksum = "sha256:1320f62331cb8e99a4b87ce7d81ceffaf129e86ae0e840b2fd7e3a21af159610"
+description = "Dovy-UI's window for macOS"
+keywords = ["ui", "gui", "desktop"]
+license = "MIT OR Apache-2.0"
