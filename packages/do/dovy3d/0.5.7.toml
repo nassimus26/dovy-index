@@ -1,0 +1,10 @@
+name = "dovy3d"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "3d"
+tag = "3d/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:c95a7cdbed3f2aa6d5ef0542f1614e04a52508ef35d30a46acc48bec2831a521"
+description = "Dovy-3D: meshes, PLY/OBJ/glTF/STL, transforms and a CPU rasterizer"
+keywords = ["3d", "mesh", "ply", "gltf", "rendering"]
+license = "MIT OR Apache-2.0"

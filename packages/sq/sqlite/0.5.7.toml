@@ -1,0 +1,10 @@
+name = "sqlite"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "db-drivers/sqlite"
+tag = "db-drivers/sqlite/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:86277a63662cba327fc950270a803fcad9d5584db51cee89e1e28e60d4e90e0c"
+description = "SQLite driver for src/std/sql, over the system libsqlite3"
+keywords = ["database", "sqlite", "sql", "driver"]
+license = "MIT OR Apache-2.0"

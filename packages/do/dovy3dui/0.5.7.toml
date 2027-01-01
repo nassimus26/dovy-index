@@ -1,0 +1,10 @@
+name = "dovy3dui"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "products/3d/ui"
+tag = "products/3d/ui/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:2b91f8a5dfdd249bc8e282926f18fc0d74e0bada5db8c707bc83e6f3fc562acf"
+description = "Dovy-3D's Viewport3D component for Dovy-UI: orbit, pan and zoom by mouse, touch and keys"
+keywords = ["3d", "ui", "viewer", "mesh"]
+license = "MIT OR Apache-2.0"

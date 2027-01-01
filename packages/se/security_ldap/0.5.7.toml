@@ -1,0 +1,10 @@
+name = "security_ldap"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/security-ldap"
+tag = "src/packages/security-ldap/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:30862234a502b05d3494dfae79a7d3e8e7903de41ab6b7b662117f7bc4b88a66"
+description = "Sign-in against LDAP directories and Active Directory, with groups as roles"
+keywords = ["security", "ldap", "active-directory", "authentication"]
+license = "MIT OR Apache-2.0"

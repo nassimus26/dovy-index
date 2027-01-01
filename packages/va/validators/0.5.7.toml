@@ -1,0 +1,10 @@
+name = "validators"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/validators"
+tag = "packages/validators/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:1d700c6a1e39777866bfcb709be8d10dedbfe674d93e46f00861e79f67e07461"
+description = "Constraints for phone numbers, IBAN, BIC, postal codes, VAT and national identifiers, payment cards, ISBN and EAN"
+keywords = ["validation", "constraints", "iban", "phone", "vat"]
+license = "MIT OR Apache-2.0"

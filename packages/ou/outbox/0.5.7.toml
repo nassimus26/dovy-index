@@ -1,0 +1,10 @@
+name = "outbox"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/outbox"
+tag = "src/packages/outbox/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:89323bea6b701aecec4d9e9810d5f699570d53487722c76a5ea7c28558442e05"
+description = "The transactional outbox: messages saved with a database change, then sent at least once, in order for each key"
+keywords = ["outbox", "events", "messages", "transactions", "kafka"]
+license = "MIT OR Apache-2.0"

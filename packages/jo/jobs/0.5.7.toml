@@ -1,0 +1,10 @@
+name = "jobs"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/jobs"
+tag = "packages/jobs/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:4a9850f34b3cd95edd0fe11da68f2bab64d526f1f69b0176b76255bfcb5b8f71"
+description = "The former name of dovyflow (Dovy-Flow): the same functions, for programs that import jobs"
+keywords = ["jobs", "queue", "background", "workers"]
+license = "MIT OR Apache-2.0"

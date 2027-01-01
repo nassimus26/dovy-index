@@ -1,0 +1,10 @@
+name = "mysql"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "db-drivers/mysql"
+tag = "db-drivers/mysql/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:bf6bbe7358bb65a58bf73d74b3de93d1d1946f0aae0297c415a98a6e04c8a736"
+description = "MySQL and MariaDB driver for src/std/sql"
+keywords = ["database", "mysql", "mariadb", "sql", "driver"]
+license = "MIT OR Apache-2.0"

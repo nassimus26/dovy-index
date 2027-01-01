@@ -1,0 +1,10 @@
+name = "security_kerberos"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/security-kerberos"
+tag = "src/packages/security-kerberos/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:31fc2e46f8331943252f769890a431c9628e50919378b3b1bc6ade594aa721fe"
+description = "Sign-in with Kerberos tickets over HTTP Negotiate (SPNEGO), for company networks and Active Directory"
+keywords = ["security", "kerberos", "spnego", "authentication"]
+license = "MIT OR Apache-2.0"

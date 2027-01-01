@@ -1,0 +1,10 @@
+name = "dovyflow_studio"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "products/flow/flow-studio"
+tag = "products/flow/flow-studio/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:645e04e49eae3c299315eb0ed9aa163d5d010b7ee4bec1544701c5d5302288df"
+description = "Draw flows in the browser or write them as Dovy scripts: versions, trial runs, rights and limits"
+keywords = ["flow", "workflow", "editor", "low-code", "scripts"]
+license = "MIT OR Apache-2.0"

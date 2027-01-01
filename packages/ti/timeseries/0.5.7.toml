@@ -1,0 +1,10 @@
+name = "timeseries"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/timeseries"
+tag = "packages/timeseries/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:2196290c3c25351f4b0aae7b542a848feff5028d9ea86fe429149dc46d4c496a"
+description = "Series of measured points kept in PostgreSQL or another SQL database: ranges, buckets of time, downsampling and retention"
+keywords = ["timeseries", "metrics", "postgres", "database"]
+license = "MIT OR Apache-2.0"

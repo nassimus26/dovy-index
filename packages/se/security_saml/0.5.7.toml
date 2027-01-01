@@ -1,0 +1,10 @@
+name = "security_saml"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/security-saml"
+tag = "src/packages/security-saml/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:eb3ed25ed7233512953d661d29d961802e0407178c0b5db63f01f35081b00145"
+description = "Sign-in with SAML 2.0 identity providers: the browser's Web SSO, signed and encrypted assertions"
+keywords = ["security", "saml", "sso", "authentication"]
+license = "MIT OR Apache-2.0"

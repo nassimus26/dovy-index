@@ -1,0 +1,10 @@
+name = "dovyflow_web"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "products/flow/flow-web"
+tag = "products/flow/flow-web/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:1aec84b0bd51576ea6dc9a678410f3d8a04577d249ee95f46364d4e2ce85ea33"
+description = "Web pages for Dovy-Flow: watch flows and their runs, start, cancel, restart and backfill them"
+keywords = ["flow", "workflow", "jobs", "dashboard"]
+license = "MIT OR Apache-2.0"

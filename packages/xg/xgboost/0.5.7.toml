@@ -1,0 +1,10 @@
+name = "xgboost"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/xgboost"
+tag = "packages/xgboost/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:aed25353798de1505c720b1ed5347caf235a20eea927113f176a0f2a52bb7f7c"
+description = "Typed XGBoost bindings: training, early stopping, predictions and importances"
+keywords = ["ml", "xgboost", "gradient-boosting"]
+license = "MIT OR Apache-2.0"

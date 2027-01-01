@@ -1,0 +1,10 @@
+name = "kafka"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "packages/kafka"
+tag = "packages/kafka/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:b2f8dbe604c38e834c50fd8edb845b407fdd290326182ca5bad348b5ac152110"
+description = "Kafka client over librdkafka: producers, consumers and admin"
+keywords = ["kafka", "streaming", "messaging"]
+license = "MIT OR Apache-2.0"

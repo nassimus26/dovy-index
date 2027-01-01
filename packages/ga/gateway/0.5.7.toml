@@ -1,0 +1,10 @@
+name = "gateway"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/gateway"
+tag = "src/packages/gateway/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:e1a1678ab31fe6b20897e9b21052e37de65312a13df1957e8be8f80271a481da"
+description = "An API gateway: routes to several services, with sign-in and rules, limits per caller, timeouts, retries and circuit breakers"
+keywords = ["gateway", "proxy", "routing", "rate-limit", "http"]
+license = "MIT OR Apache-2.0"

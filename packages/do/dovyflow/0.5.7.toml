@@ -1,0 +1,10 @@
+name = "dovyflow"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "products/flow/flow"
+tag = "products/flow/flow/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:9b60723aef16324d3458bc934e3658252cdafa52336dbd5dbe023abbe3872437"
+description = "Dovy-Flow, background and scheduled jobs: queues with leases, fences, retries, delays and schedules"
+keywords = ["jobs", "queue", "background", "workers"]
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,10 @@
+name = "flags"
+version = "0.5.7"
+repository = "github.com/nassimus26/dovy"
+dir = "src/packages/flags"
+tag = "src/packages/flags/v0.5.7"
+commit = "bbee8e9ba7de80c33a649f7b2326409ec322ebf6"
+checksum = "sha256:2d3632610d659a8621b6204a0eece7e93cd5d9e520d4e2c83beb3f26338f49ef"
+description = "Feature flags as the variants of an enum, read from the configuration and switched live, for a share or a list of users"
+keywords = ["feature", "flags", "toggles", "rollout", "configuration"]
+license = "MIT OR Apache-2.0"
